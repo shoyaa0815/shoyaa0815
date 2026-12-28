@@ -3,7 +3,7 @@
 
 ## Interests
 
-- Robotics
+- Robotics Software
 - Artificial Intelligence
 - Physical AI
 
